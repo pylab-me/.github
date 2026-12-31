@@ -12,10 +12,10 @@ If you’re looking for a developer who can deliver **production‑grade, privac
 <!-- PROFILE_METRICS:CARDS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-mobile-dark.svg?v=41386ad776a3" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-mobile-light.svg?v=8bf043e3967c" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-desktop-dark.svg?v=eb1c8df31025" />
-    <img src="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-desktop-light.svg?v=9e8de708209e" width="100%" alt="Repository metadata dashboard: overview, languages, source or freshness, and public/private visibility" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-mobile-dark.svg?v=e8995903ea60" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-mobile-light.svg?v=bca31f7decf9" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-desktop-dark.svg?v=956ce2a850e0" />
+    <img src="https://raw.githubusercontent.com/pylab-me/.github/main/assets/metrics/dashboard-desktop-light.svg?v=6642100f41fa" width="100%" alt="Repository metadata dashboard: overview, languages, source or freshness, and public/private visibility" />
   </picture>
 </p>
 <!-- PROFILE_METRICS:CARDS:END -->
